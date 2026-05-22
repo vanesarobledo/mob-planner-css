@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mob Planner Day View (Proof-of-Concept)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<main>
+    <header>
+        <h1>Welcome, Julia!</h1>
+        <time>2026-05-20 0:00</time>
+    </header>
+
+    <div id="welcome">
+        <h2 id="welcome-date">Tuesday, May 19, 2026</h2>
+        <div id="welcome-squad">You're on the <strong>Welcome Wagon</strong>!</div>
+    </div>
+
+    <div id="status">
+        <div id="members-list">
+            <Label for="members">Our Team:</Label>
+            <select name="members" id="members" size="6">
+                <option value="vanesa" class="bg-yellow-300">Vanesa</option>
+                <option value="zahra" class="bg-green-500 champion">Zahra</option>
+                <option value="julia" class="bg-yellow-300">Julia</option>
+                <option value="josiah" class="bg-green-500">Josiah</option>
+                <option value="nick" class="bg-red-400">Nick</option>
+                <option value="felipe" class="bg-neutral-300 navigator">Felipe</option>
+            </select>
+        </div>
+
+        <div id="traffic-light">
+            <fieldset name="traffic_light">
+                <legend>Select a traffic light:</legend>
+                <div id="red-light" class="light">
+                    <input type="radio" id="red" value="red" name="traffic_light" />
+                    <label for="red">Red: I'm having a bad day / I'm exhausted / I'm sick</label>
+                </div>
+                <div id="yellow-light" class="light">
+                    <input type="radio" id="yellow" value="yellow" name="traffic_light" />
+                    <label for="yellow">Yellow: I'm not feeling great / I'm a little tired</label>
+                </div>
+                <div id="green-light" class="light">
+                    <input type="radio" id="green" value="green" name="traffic_light" />
+                    <label for="green">Green: I feel great / I'm at a normal state</label>
+                </div>
+            </fieldset>
+            <button>Submit</button>
+        </div>
+    </div>
+
+    <div id="client-message" class="bubble">
+        <textarea rows="10" cols="50">
+Good morning,
+
+Yesterday, Dakal completed:
+
+
+Today, Dakal will be working on:
+
+
+Have a good day!
+        </textarea>
+    </div>
+
+    <div id="goals">
+        <div id="goals-good-day">
+            <label for="good_day">A good day would be...</label>
+            <div class="goals-input">
+                <input type="text" name="good_day" id="good_day" placeholder="Finish feature x" />
+                <button>Add</button>
+            </div>
+        </div>
+        <div id="goals-great-day">
+            <label for="great_day">A great day would be...</label>
+            <div class="goals-input">
+                <input type="text" name="great_day" id="great_day" />
+                <button>Add</button>
+            </div>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>
