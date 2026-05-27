@@ -84,6 +84,16 @@ main {
     gap: 2em;
 }
 
+/* Responsiveness */
+@media screen and (width <= 900px) {
+    main {
+        display: block;
+    }
+    main section {
+        padding: 1em 0;
+    }
+}
+
 /* ===========
 HEADER
 ============= */
