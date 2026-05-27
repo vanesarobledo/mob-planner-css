@@ -16,36 +16,141 @@
 
     <div id="status">
         <div id="members-list">
-            <Label for="members">Our Team:</Label>
-            <select name="members" id="members" size="7">
-                <option value="vanesa" class="bg-yellow-300">Vanesa</option>
-                <option value="zahra" class="bg-green-500 champion">Zahra</option>
-                <option value="julia" class="bg-yellow-300">Julia</option>
-                <option value="josiah" class="bg-green-500">Piero</option>
-                <option value="josiah" class="bg-green-500">Josiah</option>
-                <option value="nick" class="bg-red-400 navigator">Nick</option>
-                <option value="felipe" class="bg-neutral-300 navigator">Felipe</option>
-            </select>
+                <div class="member-status bg-yellow-300">
+                    <label>Vanesa</label>
+                    <div class="member-traffic-light">
+                        <fieldset>
+                            <div class="light">
+                                <input type="radio" class="red-light" value="red" name="traffic_light_vanesa" />
+                                <label>Red: I'm having a bad day / I'm exhausted / I'm sick</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="yellow-light" value="yellow" name="traffic_light_vanesa" />
+                                <label>Yellow: I'm not feeling great / I'm a little tired</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="green-light" value="green" name="traffic_light_vanesa" />
+                                <label>Green: I feel great / I'm at a normal state</label>
+                            </div>
+                        </fieldset>
+                    </div>
+                </div>
+                <div class="member-status bg-green-500">
+                    <label class="champion">Zahra</label>
+                    <div class="member-traffic-light">
+                        <fieldset>
+                            <div class="light red-light">
+                                <input type="radio" class="red-light" value="red" name="traffic_light_zahra" />
+                                <label>Red: I'm having a bad day / I'm exhausted / I'm sick</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="yellow-light" value="yellow" name="traffic_light_zahra" />
+                                <label>Yellow: I'm not feeling great / I'm a little tired</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="green-light" value="green" name="traffic_light_zahra" />
+                                <label>Green: I feel great / I'm at a normal state</label>
+                            </div>
+                        </fieldset>
+                    </div>
+                </div>
+                <div class="member-status bg-yellow-300">
+                    <label>Julia</label>
+                    <div class="member-traffic-light">
+                        <fieldset>
+                            <div class="light red-light">
+                                <input type="radio" class="red-light" value="red" name="traffic_light_julia" />
+                                <label>Red: I'm having a bad day / I'm exhausted / I'm sick</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="yellow-light" value="yellow" name="traffic_light_julia" />
+                                <label>Yellow: I'm not feeling great / I'm a little tired</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="green-light" value="green" name="traffic_light_julia" />
+                                <label>Green: I feel great / I'm at a normal state</label>
+                            </div>
+                        </fieldset>
+                    </div>
+                </div>
+                <div class="member-status bg-green-500">
+                    <label>Piero</label>
+                    <div class="member-traffic-light">
+                        <fieldset>
+                            <div class="light red-light">
+                                <input type="radio" class="red-light" value="red" name="traffic_light_piero" />
+                                <label>Red: I'm having a bad day / I'm exhausted / I'm sick</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="yellow-light" value="yellow" name="traffic_light_piero" />
+                                <label>Yellow: I'm not feeling great / I'm a little tired</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="green-light" value="green" name="traffic_light_piero" />
+                                <label>Green: I feel great / I'm at a normal state</label>
+                            </div>
+                        </fieldset>
+                    </div>
+                </div>
+                <div class="member-status bg-green-500">
+                    <label>Josiah</label>
+                    <div class="member-traffic-light">
+                        <fieldset>
+                            <div class="light red-light">
+                                <input type="radio" class="red-light" value="red" name="traffic_light_josiah" />
+                                <label>Red: I'm having a bad day / I'm exhausted / I'm sick</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="yellow-light" value="yellow" name="traffic_light_josiah" />
+                                <label>Yellow: I'm not feeling great / I'm a little tired</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="green-light" value="green" name="traffic_light_josiah" />
+                                <label>Green: I feel great / I'm at a normal state</label>
+                            </div>
+                        </fieldset>
+                    </div>
+                </div>
+                <div class="member-status bg-red-400">
+                    <label class="navigator">Nick</label>
+                    <div class="member-traffic-light">
+                        <fieldset>
+                            <div class="light red-light">
+                                <input type="radio" class="red-light" value="red" name="traffic_light_nick" />
+                                <label>Red: I'm having a bad day / I'm exhausted / I'm sick</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="yellow-light" value="yellow" name="traffic_light_nick" />
+                                <label>Yellow: I'm not feeling great / I'm a little tired</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="green-light" value="green" name="traffic_light_nick" />
+                                <label>Green: I feel great / I'm at a normal state</label>
+                            </div>
+                        </fieldset>
+                    </div>
+                </div>
+                <div class="member-status bg-neutral-300">
+                    <label class="navigator">Felipe</label>
+                    <div class="member-traffic-light">
+                        <fieldset>
+                            <div class="light red-light">
+                                <input type="radio" class="red-light" value="red" name="traffic_light_felipe" />
+                                <label>Red: I'm having a bad day / I'm exhausted / I'm sick</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="yellow-light" value="yellow" name="traffic_light_felipe" />
+                                <label>Yellow: I'm not feeling great / I'm a little tired</label>
+                            </div>
+                            <div class="light">
+                                <input type="radio" class="green-light" value="green" name="traffic_light_felipe" />
+                                <label>Green: I feel great / I'm at a normal state</label>
+                            </div>
+                        </fieldset>
+                    </div>
+                </div>
         </div>
 
-        <div id="traffic-light">
-            <fieldset name="traffic_light">
-                <legend>Select a traffic light:</legend>
-                <div id="red-light" class="light">
-                    <input type="radio" id="red" value="red" name="traffic_light" />
-                    <label for="red">Red: I'm having a bad day / I'm exhausted / I'm sick</label>
-                </div>
-                <div id="yellow-light" class="light">
-                    <input type="radio" id="yellow" value="yellow" name="traffic_light" />
-                    <label for="yellow">Yellow: I'm not feeling great / I'm a little tired</label>
-                </div>
-                <div id="green-light" class="light">
-                    <input type="radio" id="green" value="green" name="traffic_light" />
-                    <label for="green">Green: I feel great / I'm at a normal state</label>
-                </div>
-            </fieldset>
-            <button>Submit</button>
-        </div>
     </div>
 
     <div id="goals">
