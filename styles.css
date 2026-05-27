@@ -78,8 +78,8 @@ main {
     display: grid;
     grid-template-areas:
             "header header"
-            "welcome status"
-            "client-message goals-form";
+            "status goals-form"
+            "status client-message";
     padding: 1em;
     gap: 2em;
 }
@@ -101,28 +101,6 @@ header h1 {
 header time {
     font-size: 2em;
     color: var(--grey);
-}
-
-/* ===========
-WELCOME
-============= */
-#welcome {
-    grid-area: welcome;
-    font-size: 1.8em;
-    text-align: left;
-}
-
-#welcome-header {
-    font-weight: normal;
-}
-
-#welcome-date {
-    text-transform: uppercase;
-}
-
-#welcome-squad {
-    border: var(--black-border);
-    padding: 1em 0.5em;
 }
 
 /* ===========
