@@ -85,7 +85,7 @@ main {
 }
 
 /* Responsiveness */
-@media screen and (width <= 900px) {
+@media screen and (width <= 850px) {
     main {
         display: block;
     }
@@ -203,26 +203,41 @@ GOALS
     font-size: var(--input-font-size);
 }
 
-#goals div#goals-list {
+#goals-list {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 1em;
 }
 
+#goals-list div {
+    border: var(--black-border);
+    padding: 0.5em;
+    /* To enable scrolling:
+    max-height: ...;
+    overflow: auto; */
+}
+
 #goals-list h2 {
     text-align: center;
     margin: 0 auto;
+    width: 100%;
+    border-bottom: var(--black-border);
 }
 
 #goals-list ul {
     list-style: none;
+    padding: 0;
 }
 
 #goals-list label {
     display: grid;
     grid-template-columns: 1em auto;
-    gap: 0.25em;
+    gap: 0.5em;
     line-height: 1.1;
+}
+
+#goals-list input[type="checkbox"] {
+    width: 2em;
 }
 
 /* ===========
@@ -253,10 +268,6 @@ Members List
     display: flex;
     justify-content: space-between;
     align-items: center;
-
-    /* Background image styling for icon display */
-    background-repeat: no-repeat;
-    background-position: right;
 }
     #members-list .member-status:last-child {
         border-bottom: var(--black-border);
