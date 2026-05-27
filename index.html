@@ -10,17 +10,18 @@
 
 <main>
     <header>
-        <h2 id="welcome-date">Tuesday, May 19, 2026</h2>
+        <h1>Tuesday, May 19, 2026</h1>
         <time>2026-05-20 12:54pm</time>
     </header>
 
     <div id="status">
         <div id="members-list">
             <Label for="members">Our Team:</Label>
-            <select name="members" id="members" size="6">
+            <select name="members" id="members" size="7">
                 <option value="vanesa" class="bg-yellow-300">Vanesa</option>
                 <option value="zahra" class="bg-green-500 champion">Zahra</option>
                 <option value="julia" class="bg-yellow-300">Julia</option>
+                <option value="josiah" class="bg-green-500">Piero</option>
                 <option value="josiah" class="bg-green-500">Josiah</option>
                 <option value="nick" class="bg-red-400 navigator">Nick</option>
                 <option value="felipe" class="bg-neutral-300 navigator">Felipe</option>
@@ -47,6 +48,40 @@
         </div>
     </div>
 
+    <div id="goals">
+
+        <div id="goal-form">
+            <label for="good_day">A good day would be...</label>
+            <div class="goals-input">
+                <input type="text" name="good_day" id="good_day" placeholder="Finish feature x" />
+                <button>Add</button>
+            </div>
+
+            <label for="great_day">A great day would be...</label>
+            <div class="goals-input">
+                <input type="text" name="great_day" id="great_day" />
+                <button>Add</button>
+            </div>
+        </div>
+
+        <div id="goals-list">
+            <div id="goals-good-day">
+                <h2>Good Day Goals</h2>
+                <ul>
+                    <li><label><input type="checkbox" /> Add unit tests</label></li>
+                    <li><label><input type="checkbox" /> Finish controller</label></li>
+                </ul>
+            </div>
+            <div id="goals-great-day">
+                <h2>Great Day Goals</h2>
+                <ul>
+                    <li><label><input type="checkbox" /> Finish client ticket</label></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
     <div id="client-message">
         <div class="bubble">
         <textarea rows="10" cols="50" >
@@ -62,23 +97,6 @@ Have a good day!
         </textarea>
         </div>
         <button>Save</button>
-    </div>
-
-    <div id="goals">
-        <div id="goals-good-day">
-            <label for="good_day">A good day would be...</label>
-            <div class="goals-input">
-                <input type="text" name="good_day" id="good_day" placeholder="Finish feature x" />
-                <button>Add</button>
-            </div>
-        </div>
-        <div id="goals-great-day">
-            <label for="great_day">A great day would be...</label>
-            <div class="goals-input">
-                <input type="text" name="great_day" id="great_day" />
-                <button>Add</button>
-            </div>
-        </div>
     </div>
 </main>
 

@@ -166,7 +166,6 @@ GOALS
     grid-area: goals-form;
     display: flex;
     flex-direction: column;
-    gap: 2em;
     font-size: 1.4em;
     text-align: left;
 }
@@ -175,19 +174,15 @@ GOALS
     margin-bottom: 0.5em;
 }
 
-#goals div {
-    display: flex;
-    flex-direction: column;
-}
-
 #goals .goals-input {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     gap: 0.5em;
+    margin-bottom: 1em;
 }
 
-#goals input {
+#goals input[type="text"] {
     padding: 0.75em;
     border: var(--black-border);
     font-size: var(--input-font-size);
@@ -196,6 +191,28 @@ GOALS
 
 #goals button {
     font-size: var(--input-font-size);
+}
+
+
+#goals div#goals-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1em;
+}
+
+#goals-list h2 {
+    text-align: center;
+    margin: 0 auto;
+}
+
+#goals-list ul{
+    list-style: none;
+}
+
+#goals-list label {
+    display: grid;
+    grid-template-columns: 1em auto;
+    gap: 0.5em;
 }
 
 /* ===========
