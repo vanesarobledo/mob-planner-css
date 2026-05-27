@@ -317,9 +317,6 @@ Members List
 /* -----------
 Traffic Light
 -----------*/
-.member-traffic-light {
-}
-
 .member-traffic-light fieldset {
     background: var(--bg-traffic-light);
     display: flex;
@@ -389,15 +386,28 @@ Traffic Light
     }
 
     .member-traffic-light input[type="radio"]:checked.yellow-light {
-        background: var(--yellow);
-        border-color: var(--yellow);
-        box-shadow: 0 0 1em var(--yellow);
-    }
+            background: var(--yellow);
+            border-color: var(--yellow);
+            box-shadow: 0 0 1em var(--yellow);
+        }
 
     .member-traffic-light input[type="radio"]:checked.green-light {
         background: var(--green);
         border-color: var(--green);
         box-shadow: 0 0 1em var(--green);
+    }
+
+    /* Change member status background when checked */
+    .member-status:has(input[type="radio"]:checked.red-light) {
+        background: var(--red);
+    }
+
+    .member-status:has(input[type="radio"]:checked.yellow-light) {
+        background: var(--yellow);
+    }
+
+    .member-status:has(input[type="radio"]:checked.green-light) {
+        background: var(--green);
     }
 
     /* When light is hovered over, display the corresponding label */
