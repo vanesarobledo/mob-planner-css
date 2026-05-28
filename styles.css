@@ -414,3 +414,32 @@ Traffic Light
     .member-traffic-light .light:hover label {
         display: block;
     }
+
+
+    /* Show emoticons for each traffic light */
+    /* Colour-Blind Patch */
+
+    .member-traffic-light input[type="radio"].red-light::after {
+        color: #fff;
+        padding: 5%;
+    }
+
+    .member-traffic-light input[type="radio"].yellow-light::after {
+        padding: 10%;
+    }
+
+    .member-traffic-light input[type="radio"].green-light::after {
+        padding: 10%;
+    }
+
+    .member-traffic-light input[type="radio"]:checked.red-light::after {
+        content: "😔";
+    }
+
+    .member-traffic-light input[type="radio"]:checked.yellow-light:after {
+        content: "😐";
+    }
+
+    .member-traffic-light input[type="radio"]:checked.green-light::after {
+        content: "😀";
+    }
